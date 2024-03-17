@@ -16,6 +16,7 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 ![image](https://github.com/dhanush983/7376212IT125/assets/140326040/aabdb1d3-fab3-4c48-82e1-ff548b9456a0)
 
 6.CHECKED GO VERSION IN PC:
+![image](https://github.com/dhanush983/7376212IT125/assets/140326040/088160fb-c5ad-44b5-8bd1-0b068e8e152a)
 
 
 
