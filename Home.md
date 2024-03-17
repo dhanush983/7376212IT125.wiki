@@ -30,6 +30,10 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 10.EXECUTED FIRST PROGRAM IN GO:
 ![image](https://github.com/dhanush983/7376212IT125/assets/140326040/f2ae374f-0ccb-4789-a326-56e6d99d92c8)
 
+11.CREATED EXE FILE OF A FILE USING GO go build hello.exe:
+<img width="315" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/425cdd0b-0169-41a3-b6f7-88e57fcc8293">
+
+
 
 
 
