@@ -21,6 +21,10 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 7.ADDED POSTMAN EXTENSIONS IN VSCODE:
 ![image](https://github.com/dhanush983/7376212IT125/assets/140326040/e7393140-4b06-4c6c-9c38-0468d5fb69ee)
 
+8.CREATED ACCOUNT IN DOCKER HUB:
+<img width="905" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/1f1eddcc-6acf-4ae7-bf01-506105add52d">
+
+
 
 
 
