@@ -85,6 +85,15 @@ AND THEN USE THE ABOVE COMMAND
 
 AND THE SIZE HAVE BEEN REDUCED TO 26 MB
 
+16.PUSHED IMAGES TO DOCKER USING THE FOLLOWING COMMANDS
+    1.docker login
+    2.docker tag 7376212it125-multistage dhanush983/golang
+    3.docker images
+    4.docker push dhanush983/golang
+
+<img width="947" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/606aadc4-100d-46ab-b362-ba243598f84a">
+
+
 
 
 
