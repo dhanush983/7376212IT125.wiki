@@ -24,6 +24,10 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 8.CREATED ACCOUNT IN DOCKER HUB:
 <img width="905" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/1f1eddcc-6acf-4ae7-bf01-506105add52d">
 
+9.CREATED ACCOUNT IN DOCKER DESKTOP:
+![image](https://github.com/dhanush983/7376212IT125/assets/140326040/49adb861-2a10-43b2-9197-892de2e66c03)
+
+
 
 
 
