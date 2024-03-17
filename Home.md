@@ -48,7 +48,7 @@ CODE:
 <img width="618" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/531be861-13f9-4cec-a097-51f22cfe5d0c">
 
 -/hello 
-<img width="946" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/a6df4be5-1a14-4a33-b6ed-dcaa16215031">
+<img width="317" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/38958aa3-80f8-45f2-b836-909128914055">
 
 -/name
 <img width="914" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/33f9d5b0-77bf-4df1-9fbf-1b41de61f8ba">
