@@ -15,6 +15,11 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 5.ADDED GOLANG EXTENSION IN VS CODE:
 ![image](https://github.com/dhanush983/7376212IT125/assets/140326040/aabdb1d3-fab3-4c48-82e1-ff548b9456a0)
 
+6.CHECKED GO VERSION IN PC:
+<img width="483" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/cfe91785-8ec6-45bb-ab5e-65ff5532ce72">
+
+
+
 
 
 
