@@ -64,6 +64,14 @@ CODE:
 -/color
 <img width="876" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/387bc506-a8a3-4859-ae24-35082cd91c3f">
 
+13. CREATED A DOCKER FILE 
+
+<img width="601" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/96e42ff2-32d3-446f-ad23-4dbd6230898a">
+
+14. BUILD THE DOCKER FILE USING docker build -t 7376212it125 .
+
+<img width="515" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/e8206613-60a0-4c0c-a1ca-e57ecb14266a">
+
 
 
 
