@@ -71,6 +71,21 @@ CODE:
 14. BUILD THE DOCKER FILE USING docker build -t 7376212it125 .
 
 <img width="515" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/e8206613-60a0-4c0c-a1ca-e57ecb14266a">
+ 
+IT HAS A SIZE OF 896 MB .
+
+15. TO REDUCE THE SIZE I HAVE USED docker build -t 7376212it125-multistage .
+ CREATE A NEW Dockerfile-old
+  
+<img width="386" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/cf66c71f-62b2-4ed8-9ea9-42f182e6b6d0">
+
+AND THEN USE THE ABOVE COMMAND 
+
+<img width="599" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/8f63e557-75e2-4fea-81d6-b8915366e6d2">
+
+AND THE SIZE HAVE BEEN REDUCED TO 26 MB
+
+
 
 
 
