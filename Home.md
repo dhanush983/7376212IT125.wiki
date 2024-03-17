@@ -34,6 +34,39 @@ Welcome to the 7376212IT125 BUILDING MICROSERVICES USING GOLANG!
 
 <img width="315" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/425cdd0b-0169-41a3-b6f7-88e57fcc8293">
 
+12. WEB SERVER: 
+    -CREATED A SIMPLE HTTP SERVER USING GO
+    -UPDATED THE ENDPOINTS AS MENTIONED BELOW:
+      -/hello - HELLOWORLD
+      -/name - DHANUSHKUMAR D
+      -/regnumber - 7376212IT125
+      -/department - INFORMATION TECHNOLOGY
+      -/color - BLUE
+CODE:
+ 
+<img width="618" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/531be861-13f9-4cec-a097-51f22cfe5d0c">
+
+-/hello 
+<img width="946" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/a6df4be5-1a14-4a33-b6ed-dcaa16215031">
+
+-/name
+<img width="914" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/33f9d5b0-77bf-4df1-9fbf-1b41de61f8ba">
+
+-/regnumber
+<img width="930" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/a96bb087-7586-4a9e-9eb1-3f0259fe5b23">
+
+-/department
+<img width="902" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/3862a85a-abcf-4cbe-ac9b-98d22e360d7d">
+
+-/color
+<img width="876" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/387bc506-a8a3-4859-ae24-35082cd91c3f">
+
+
+
+
+
+
+
 
 
 
