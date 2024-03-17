@@ -95,6 +95,9 @@ AND THE SIZE HAVE BEEN REDUCED TO 26 MB
 
 <img width="947" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/606aadc4-100d-46ab-b362-ba243598f84a">
 
+<img width="951" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/486a25f7-6fc3-4fc4-b99b-d3ad35e8a520">
+
+
 
 
 
