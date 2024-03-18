@@ -97,6 +97,15 @@ AND THE SIZE HAVE BEEN REDUCED TO 26 MB
 
 <img width="951" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/486a25f7-6fc3-4fc4-b99b-d3ad35e8a520">
 
+17.pushed the entire project developed by go using git commands like 
+   git init,git add .,git commit -m "http server" ,git branch -M main,git push -u origin main.
+
+<img width="426" alt="image" src="https://github.com/dhanush983/7376212IT125/assets/140326040/165c8c96-8a11-40fd-a058-f0a6982d4dfd">
+
+18.project pushed to github:
+![image](https://github.com/dhanush983/7376212IT125/assets/140326040/7732f3f4-47fe-4321-9200-21b2a84def66)
+
+
 
 
 
